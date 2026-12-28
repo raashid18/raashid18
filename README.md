@@ -76,10 +76,10 @@ I am a **Cloud & DevOps Engineer** from India with **~3 years of hands-on experi
 
 ### 📈 GitHub Analytics
 
-<div align="center">
+<!-- <div align="center">
   <img height="170em" src="https://github-readme-stats.vercel.app/api?username=raashid18&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Raashid's GitHub Stats" />
   <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raashid18&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+</div> -->
 
 <div align="center">
   <br />
