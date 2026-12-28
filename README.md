@@ -28,7 +28,7 @@ I am a **Cloud & DevOps Engineer** from India with **~3 years of hands-on experi
 - 🌱 **Currently deepening:** Advanced Kubernetes troubleshooting, GitOps workflows with Argo CD, and cloud security.
 - 👯 **Open to collaborating on:** DevOps, Cloud-Native, and automation tooling projects.
 - 🎬 **Fun fact:** I’m a part-time YouTuber and indie creator (Creator of *Arrow Puzzle*).
-- 📫 **Reach me:** [h.raashid49@gmail.com](mailto:mdraashidhussain1@gmail.com)
+- 📫 **Reach me:** [mdraashidhussain1@gmail.com](mailto:mdraashidhussain1@gmail.com)
 
 ---
 
