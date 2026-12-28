@@ -12,7 +12,7 @@
     <a href="https://www.linkedin.com/in/md-raashid-hussain-4645ab192/" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:h.raashid49@gmail.com">
+    <a href="mailto:mdraashidhussain1@gmail.com">
       <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -28,7 +28,7 @@ I am a **Cloud & DevOps Engineer** from India with **~3 years of hands-on experi
 - 🌱 **Currently deepening:** Advanced Kubernetes troubleshooting, GitOps workflows with Argo CD, and cloud security.
 - 👯 **Open to collaborating on:** DevOps, Cloud-Native, and automation tooling projects.
 - 🎬 **Fun fact:** I’m a part-time YouTuber and indie creator (Creator of *Arrow Puzzle*).
-- 📫 **Reach me:** [h.raashid49@gmail.com](mailto:h.raashid49@gmail.com)
+- 📫 **Reach me:** [h.raashid49@gmail.com](mailto:mdraashidhussain1@gmail.com)
 
 ---
 
